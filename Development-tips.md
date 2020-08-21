@@ -29,3 +29,5 @@ To debug JS from VSCode:
     ]
 }
 ```
+
+Note: You might have to disable the new JS Debugger to get this to work (disable Debug > Javascript: Use Preview)

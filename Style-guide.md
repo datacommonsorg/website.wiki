@@ -1,5 +1,3 @@
-# Style Guide
-
 We follow the Google code style guides, and enforce lint tests on commits (which can be fixed with `./run_test.sh -f`)
 
 Please add appropriate levels of testing, including unit-tests or [webdriver](https://github.com/datacommonsorg/website/tree/master/server/webdriver_tests) tests.

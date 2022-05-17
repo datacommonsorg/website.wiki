@@ -32,8 +32,8 @@ Each of the tools on our website have a host of URL params that can be used. Her
 |logy|Whether or not to show the y-axis as a log scale|1 for true|&logy=1|
 |datex|The date to show x-axis data for|Date of the format YYYY or YYYY-MM or YYYY-MM-DD|&datex=2019|
 |datey|The date to show y-axis data for|Date of the format YYYY or YYYY-MM or YYYY-MM-DD|&datey=2019|
-|denomx|The statistical variable to use as the denominator when calculating per capita for the x-axis data|dcid of the statistical variable|&denomx=Count_Person|
-|denomy|The statistical variable to use as the denominator when calculating per capita for the y-axis data|dcid of the statistical variable|&denomy=Count_Person|
+|dx|The statistical variable to use as the denominator when calculating per capita for the x-axis data|dcid of the statistical variable|&dx=Count_Person|
+|dy|The statistical variable to use as the denominator when calculating per capita for the y-axis data|dcid of the statistical variable|&dy=Count_Person|
 |qd|Whether or not to show quadrants on the chart|1 for true, otherwise false|&qd=1|
 |ld|Whether or not to show labels with the place name on the chart|1 for true|&ld=1|
 |ct|The chart type to show|1 for bivariate map, otherwise show scatter plot|&ct=1|

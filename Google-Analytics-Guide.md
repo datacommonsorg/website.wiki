@@ -26,7 +26,7 @@ Other tools:
     1. Click [Admin](https://support.google.com/analytics/answer/6132368). 
     2. In the Property column, check that you have your new Google Analytics 4 property selected, then click Data Streams, then Web. Click the data stream.
     3. Copy the measurement ID and paste it to [configmodule.py](https://github.com/datacommonsorg/website/blob/master/server/configmodule.py).
-    4. Check the HTML of your website and make sure that after the <head>, there is an Analytics page tag that begins with: `<!-- Global Site Tag (gtag.js) - Google Analytics -->`
+    4. Check the HTML of your website and make sure that after the `<head>`, there is an Analytics page tag that begins with: `<!-- Global Site Tag (gtag.js) - Google Analytics -->`
 and ending with
 `</script>`.
 Also, check if the measurement ID is correct.

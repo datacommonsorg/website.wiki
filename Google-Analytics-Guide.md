@@ -1,7 +1,7 @@
 Data Commons uses [Google Analytics](https://support.google.com/analytics/answer/12159447?hl=en) to collect anonymous data to understand the website’s performance and continuously improve our website.
 
 ## Google Analytics Events
-Here are the [custom events](https://support.google.com/analytics/answer/12229021?hl=en&ref_topic=9756175) we added to the website. For details, please refer to [ga_events.ts](https://github.com/datacommonsorg/website/blob/26fa4259b44490cbada79d45e7eb6a8edf0de500/static/js/shared/ga_events.ts).
+Following are the [custom events](https://support.google.com/analytics/answer/12229021?hl=en&ref_topic=9756175) we added to the website. For details, please refer to [ga_events.ts](https://github.com/datacommonsorg/website/blob/26fa4259b44490cbada79d45e7eb6a8edf0de500/static/js/shared/ga_events.ts).
 
 
 Place explorer:

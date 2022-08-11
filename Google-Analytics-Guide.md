@@ -23,14 +23,14 @@ Other tools:
 1. [Understand the structure of Google Analytics account](https://support.google.com/analytics/answer/9679158?hl=en&ref_topic=12154331,12153943,2986333,&visit_id=637953283097587230-2899654634&rd=1).
 2. [Set up Analytics for your website](https://support.google.com/analytics/answer/9304153?hl=en&ref_topic=12156336,12153943,2986333,&visit_id=637953283097587230-2899654634&rd=1).
 3. Set up data collection.
-    1. Click [Admin](https://support.google.com/analytics/answer/6132368). 
-    2. In the Property column, check that you have your new Google Analytics 4 property selected, then click Data Streams, then Web. Click the data stream.
+    1. Click "[Admin](https://support.google.com/analytics/answer/6132368)". 
+    2. In the Property column, check that you have your new Google Analytics 4 property selected, then click "Data Streams", then "Web". Click the data stream.
     3. Copy the measurement ID and paste it to [configmodule.py](https://github.com/datacommonsorg/website/blob/master/server/configmodule.py).
     4. Check the HTML of your website and make sure that after the `<head>`, there is an Analytics page tag that begins with: `<!-- Global Site Tag (gtag.js) - Google Analytics -->`
 and ending with
 `</script>`.
 Also, check if the measurement ID is correct.
-4. Check Google Analytics starts to collect data.
+4. Check if Google Analytics starts to collect data.
     1. [Use real-time report](https://support.google.com/analytics/answer/1638635?hl=en#zippy=%2Cin-this-article). Trigger some events through clicking or viewing. Wait for several seconds and see if there is any data displayed in the real-time report.
 ### Custom Events Set Up
 1. [Set up events](https://support.google.com/analytics/answer/11147304?hl=en&ref_topic=9756175).
@@ -39,19 +39,19 @@ Also, check if the measurement ID is correct.
 
 Tips for adding custom events:
 1. Before setting up a new event or a new parameter, take advantage of the default events and parameters: [automatically collected events](https://support.google.com/analytics/answer/9234069?hl=en&ref_topic=9756175) and [enhanced measurement events](https://support.google.com/analytics/answer/9216061).
-2. We’d better keep the parameter name consistent when the value range of a new event’s parameter is the same as another event’s parameter. For example,  if we have a "file_download" event and a "chart_plot" event. They all need to collect stat vars and place dcids information. We suggest using the same parameter name "stat var" and "place_dcid" across the events.
+2. We’d better keep the parameter name consistent when the value range of a new event’s parameter is the same as another event’s parameter. For example,  if we have a "file_download" event and a "chart_plot" event. They all need to collect stat vars and place dcids information. We suggest using the same parameter name "stat_var" and "place_dcid" across the events.
 3. Avoid [high-cardinality](https://support.google.com/analytics/answer/12226705) parameters.
 ### [Exploration Reports](https://support.google.com/analytics/topic/9266525?hl=en&ref_topic=9228654) Set Up
 1. Create [custom dimensions](https://support.google.com/analytics/answer/10075209?hl=en&ref_topic=11151952) for custom event parameters.
-    1. On the left, click Configure > Custom definitions.
-    2. Click Create custom dimensions.
+    1. On the left, click "Configure" > "Custom definitions".
+    2. Click "Create custom dimensions".
     3. Enter a name and a description. Select a scope for the custom dimension.
     4. Select an event parameter or user property from the list or enter the name of an event parameter or user property you'll collect in the future.
-    5. Click save. You will see a value of [(not set)](https://support.google.com/analytics/answer/11151150) for a custom dimension in the first 48 hours.
+    5. Click "save". You will see a value of [(not set)](https://support.google.com/analytics/answer/11151150) for a custom dimension in the first 48 hours.
 2. [Create custom metrics](https://support.google.com/analytics/answer/10075209?hl=en&ref_topic=11151952) if needed.
 3. Set up exploration reports.
     1. Create an exploration: Click + to create a blank exploration, or use a template to get started quickly.
-    2. Add dimensions and metrics to Variables: In Variables, to the right of the DIMENSIONS or METRICS section, click +. Select the items you want from the list, then click IMPORT.
+    2. Add dimensions and metrics to Variables: In Variables, to the right of the DIMENSIONS or METRICS section, click +. Select the items you want from the list, then click "IMPORT".
     3. Add data to Tab Settings:  Double click the dimensions and metrics to apply them to the row or column section.
 
 

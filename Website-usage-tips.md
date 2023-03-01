@@ -46,3 +46,10 @@ Each of the tools on our website have a host of URL params that can be used. Her
 |statsVar|The statistical variables to show charts for|statistical variable dcids separated by "__"|&statsVar=Count_Person_Female__Count_Person_Male|
 |place|The places to show charts about|place dcids separated by ","|&place=geoId/06,country/USA|
 |chart|Options selected for each chart: delta (whether or not to show delta), pc (whether or not to show per capita), denom (dcid of statistical variable used to calculate per capita)|map of chart mprop to options object|&chart={"withdrawalRate":{"delta":true,"pc":true}}
+
+### [Browser](https://datacommons.org/browser)
+|Param key|Param description|Param values|Example|
+|----|----|----|----|
+|openSv|Opens the stat var hierarchy to the specified sv's|statistical variable dcids separated by "__"|&openSv=Count_Person_Female__Count_Person_Male|
+|statVar|The statVar to show charts for|stat var dcid|&statVar=Count_Person|
+|all|If set, all properties will be shown (including geoJsonCoordinates, etc)|1|&all=1

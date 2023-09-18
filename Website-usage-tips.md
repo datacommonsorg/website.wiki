@@ -1,6 +1,15 @@
 ## URL Params for each tool
 Each of the tools on our website have a host of URL params that can be used. Here are the available URL params for each tool.
 
+### [Visualizations](https://datacommons.org/tools/visualization) (new version of map, scatter, and timeline)
+|Param key|Param description|Param values|Example|Applicable Visualization types|
+|----|----|----|----|----|
+|visType|The visualization type|one of map, scatter, or timeline|&visType=map|all|
+|place|The place to show data for|place dcid|&place=country/USA|all|
+|placeType|The type of place to show data for|place type|&placeType=State|scatter, map|
+|sv|information about the statistical variables to show data for|A list of json objects separated by "___".<br><br>Map can take 1 variable, scatter can take 2, and timeline can take any number.<br><br>Each json object is the information for one variable and has the following fields: <ul><li>dcid: the dcid of the variable.</li><li>pc: whether or not to show the per capita for this variable. Defaults to false if not set.</li><li>log: whether or not to show this information on a log scale. Only available for scatter. Defaults to false if not set.</li><li>date: the date to get the data for. Only available for map and scatter. Defaults to using latest available date if not set</li><li>denom: the denominator to use for per capita calculations. Defaults to Count_Person if not set.</li></ul>|&sv={"dcid":{"dcid":"Count_Person_Male_AsianAlone","pc":"1","date":"2019","denom":"Count_Person_Male"}___<br>"Count_Person_Female_AsianAlone","pc":"1","date":"2019","denom":"Count_Person_Female"}|all|
+|display|Display options| a json object with the following fields: <ul><li>q: show quadrants on scatter tool</li><li>l: show place labels on scatter tool</li></ul>| &display={"q":"1","l":"1"}|scatter|
+
 ### [Map](https://datacommons.org/tools/map)
 |Param key|Param description|Param values|Example|
 |----|----|----|----|
@@ -20,7 +29,7 @@ Each of the tools on our website have a host of URL params that can be used. Her
 
 |Param key|Param description|Param values|Example|
 |----|----|----|----|
-|epd|The enclosing place type (ie. the place to show broken down data for)|place dcid|&epd=country/USA|
+|epd|The enclosing place (ie. the place to show broken down data for)|place dcid|&epd=country/USA|
 |ept|Type of place to show the data for|place type|&ept=State|
 |lb|Minimum population of places to show on the chart|number|&lb=100000|
 |ub|Maximum population of places to show on the chart|number|&ub=10000000|

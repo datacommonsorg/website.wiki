@@ -10,6 +10,22 @@ Place explorer:
 |place_category_click|{ place_category_click_source: “sidebar”, place_category_click: “economics” }|When the category redirect link is clicked on the place explorer page.|
 |place_chart_click|{ place_chart_click: “export” }|When any of the buttons below a place explorer chart is clicked.|
 
+NL Explore pages:
+|Event name|Event parameters|Triggered|
+|----|----|----|
+|explore_search_q|{ query: "search query", source: [homepage\|explore_landing\|explore] }|Triggered when query is submitted in NL search box|
+|explore_detect_fulfill|{ query: "search query", time_ms: <elapsed time for ajax call> }|Triggered when detection results are returned in NL search|
+|explore_fulfill|{ topic: <list of topics>, place: <list of places>, time_ms: <elapsed time for ajax call>}|Triggered when topic results are returned in NL search|
+
+Tiles:
+|Event name|Event parameters|Triggered|
+|----|----|----|
+|tile_explore_more|{ type: ["Timeline Tool"\|"Scatter Tool"\|"Map Tool"] }|Triggered when "Explore in ..." is clicked on Explore tiles|
+|tile_event_source|{url: <destination source URL>}|Triggered when tile source link is clicked|
+|tile_download|{ type: ["Timeline Tool"\|"Scatter Tool"\|"Map Tool"] }|Triggered when "download" button is clicked on a tile|
+|tile_download_image| - |Triggered when "download image" button is clicked on a tile download modal.|
+|tile_download_csv| - |Triggered when "download CSV" button is clicked on a tile download modal.|
+
 Other tools:
 |Event name|Example event|Triggered|
 |----|----|----|

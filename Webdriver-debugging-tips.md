@@ -34,4 +34,6 @@ Some other things you can do in the test to help with debugging:
 
 ## Take a screenshot:
 Add the following line to the test to save a screenshot in the repo root folder:
-`self.driver.save_screenshot("your_screenshot_filename.png")`
+```
+self.driver.save_screenshot("your_screenshot_filename.png")
+```
